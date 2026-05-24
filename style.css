@@ -1,0 +1,73 @@
+body{
+    margin:0;
+    background-color: rgba(168, 24, 168, 0.5);
+    display:flex;
+    justify-content: center;
+
+
+
+}
+.form{
+    position: absolute;
+    top:30%;
+    box-shadow: 1px 2px 5px rgba(240, 86, 86, 0.3);
+    border-radius: 10px;
+    width: 50%;
+    background-color: rgb(249, 169, 209);
+
+}
+
+.in{
+  width: 100%;   
+  border-radius: 10px 10px 0 0;
+  box-sizing: border-box;
+  border:none;
+  padding: 30px;
+  font-size: large;
+  font-family: cursive;
+  
+}
+
+.imput::placeholder{
+    color: rgb(223, 219, 219);
+}
+ul{
+    margin: 0%;
+    list-style-type: none;
+    padding:0;
+
+}
+.lists li{
+    padding:20px;
+    font-family: cursive;
+    border-top: dotted;
+    border-color: rgb(125, 125, 125);
+    position:relative
+}
+.fa-trash-can{
+    color:red;
+    position:absolute;
+    right:10px;
+    top:50%;
+    transform: translateY(-10px);
+    cursor: pointer;
+
+}
+.fa-square-check{
+    color: green;
+    position:absolute;
+    right:30px;
+    top:50%;
+    transform: translateY(-10px);
+    cursor:pointer;
+
+}
+
+.checked{
+ color: darkgray;
+ text-decoration: line-through;
+}
+
+.checked .fa-square-check{
+    color: darkgray;
+}
